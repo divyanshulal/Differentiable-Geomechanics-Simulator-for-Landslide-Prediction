@@ -1,5 +1,5 @@
 """
-FULL-RECORD BASELINE FIT (Gate C2 of HANDOFF_TO_CLAUDE_CODE.md)
+FULL-RECORD BASELINE FIT 
 ================================================================
 Single best-fit model trained on ALL 28 displacement observations
 (train_fraction=1.0 — no train/test split). For §5.1 parameter
